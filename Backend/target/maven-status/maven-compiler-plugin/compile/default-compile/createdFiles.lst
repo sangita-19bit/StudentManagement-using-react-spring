@@ -1,0 +1,10 @@
+com\example\osms\model\Payment.class
+com\example\osms\service\FeeServiceImpl.class
+com\example\osms\dao\PaymentRepository.class
+com\example\osms\model\Course.class
+com\example\osms\OsmsApplication.class
+com\example\osms\dao\StudentRepository.class
+com\example\osms\model\Student.class
+com\example\osms\controller\StudentController.class
+com\example\osms\dao\CourseRepository.class
+com\example\osms\service\FeeService.class
